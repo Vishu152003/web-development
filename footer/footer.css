@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.container{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.856);
+    color:white;
+          
+    }
+    .footer{
+        display: flex;
+        gap:50px;
+    }
+    i{
+        height: 30px;
+        width: 40px;
+        text-align: center;
+        padding-top: 10px;
+        
+    }
+
+    .foot-content{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: white; 
+        border:1px solid white;
+        color:black;   
+        border-radius: 50%;    
+    }
+    .links{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap:40px;
+        padding-top:30px;
+        
+    }
+    .links p{
+        font-weight: bolder;
+        font-size: 20px;
+    }
+    
+    .copy{
+        height: 30px;
+        width: 100%;
+        text-align: center;
+        background-color: black;
+        color: white;
+        padding-top: 20px;
+        
+    }    
+       

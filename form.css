@@ -1,0 +1,53 @@
+body{
+    background-color:whitesmoke;
+        
+}
+h2{
+    font-family: cursive;
+    font-weight: bolder;
+    font-size:xx-large;
+}
+form{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+fieldset{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 35px;
+    border: 2px lightslategray dashed;
+}
+#check{
+    border:2px solid black;
+    border-radius: 4px;
+}
+
+#one{
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+}
+#word{
+    border:2px solid black;
+    width: 200px;
+    border-radius: 4px;
+}
+#photo{
+    border-color: black;   
+}
+#virtual{
+ border:2px solid black;
+ height: 80px;
+ width: 150px;
+ border-radius: 4px;
+}
+
+.submit{
+    width: 80px;
+    border: 2px solid black;
+    border-radius: 4px;
+    background-color:thistle;
+}
+.submit:hover{
+    background-color: cadetblue;
+}

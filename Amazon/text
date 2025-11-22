@@ -1,0 +1,61 @@
+<section class="section10">
+                        
+                        <div class="related-items">
+                       
+                 <div class="Allproduct">              
+                    <div class="text">
+                        <!-- <i class="fa-solid fa-angle-left"></i> -->
+                        
+                        <h3 style="font-size: 20px; ">Related to items you've viewed</h3>
+                    <h4 style="font-size: 15px;color: blue;"> See more</h4> 
+                </div>
+               <div class="product">
+                <div class="product-written">
+                                        <img src="box25.jpg" alt="image" width="230px" height="200px" style="padding-top: 40px;">                
+                <h3 style="font-size: 15px;color:rgb(11, 175, 240);">KENT Digi Plus Air Fryer |</h3>
+                <h3 style="font-size: 15px;color:rgb(11, 175, 240);">4L Capacity & 1300W |</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240); ">fry,Grill,Roast & Bake|</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240); ">Digital Display & Touch |</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240);">Control Panel | Rapid...</h3>
+                <div class="icon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <p style="color:rgb(11, 175, 240)";>1,865</p>
+                </div>
+                <p>Rs 3,399.00</p>
+                <p>Get it by Sunday, July 13</p>
+                <p>FREE Delivery by Amazon</p>
+                </div>
+                
+               
+                
+                <!-- <i class="fa-solid fa-angle-right"></i> -->
+                 
+                
+                                         
+                <div class="product-written">
+                    <img src="box25-2.jpg" alt="image" width="230px" height="240px" style="padding-top: 50px;">
+                <h3 style="font-size: 15px;color:rgb(11, 175, 240);">KENT Digi Plus Air Fryer |</h3>
+                <h3 style="font-size: 15px;color:rgb(11, 175, 240);">4L Capacity & 1300W |</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240); ">fry,Grill,Roast & Bake|</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240); ">Digital Display & Touch |</h3>
+                    <h3 style="font-size: 15px;color:rgb(11, 175, 240);">Control Panel | Rapid...</h3>
+                    <div class="icon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <p style="color:rgb(11, 175, 240)";>1,865</p>
+                </div>
+                <p>Rs 3,399.00</p>
+                <p>Get it by Sunday, July 13</p>
+                <p>FREE Delivery by Amazon</p>
+                </div>
+                 </div>                 
+            </div>
+                </div>
+                        </section>

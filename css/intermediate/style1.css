@@ -1,0 +1,15 @@
+div{
+    height:100px;
+    width: 100px;
+   background-color:aquamarine;
+   /* border-width: 2px;
+    border-style:solid;
+    border-color: black;
+    text-align: center;
+*/
+border:2px solid black;
+display: flex;
+padding:25px;
+margin: 50px;
+}
+    

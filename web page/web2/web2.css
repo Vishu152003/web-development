@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+}
+.navlinks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:18px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.two{
+color: yellow;
+}
+.image{
+    height:500px; 
+    width:80%;
+    background-image: url(tour1.webp); 
+    background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+
+.section1{
+display: flex;
+justify-content: center;
+align-items: center;   
+gap:20px; 
+}
+
+.button{
+     text-align: center;
+     padding-top: 10px;
+}
+.btn{
+width: 100px;
+height: 25px;
+background-color: black;
+color: yellow;
+border: none;
+}
+.one{
+    padding-top: 10px;
+    font-weight: bolder;
+    font-size: 15px;
+}
+h5{
+    padding-top:8px;
+}
+
+
+
+
+
+
+
+
+
+

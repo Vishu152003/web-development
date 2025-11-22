@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+    <style>
+        body{
+         background-color:white;
+         margin:0;
+         padding: 0;
+         }
+         #word{
+            display:inline;
+            align-items: center;
+            justify-content: center;
+
+
+         }
+         </style>
+</head>
+<body>
+    <h2 align="center" >Student Registration Form</h1>
+    <form>
+        <fieldset>
+        <legend>Student detail</legend>    
+       <label for="Roll" id="one"><b>Roll No:<b></label>
+       <input type="text" placeholder="roll no" id="word"  required>
+       <br><br>
+       <label for="name" id="one">Student name :</label>
+       <input type="text" placeholder="FirstName" id="word" required>  -  <input type="text" placeholder="LastName" id="word" required>
+ <br><br>
+      <label for="dob" id="one">Date of Birth:</label>
+      <input type="date" placeholder="DOB" id="word" required>
+      <br><br>
+       <label for="number" id="one">Mobile no. :</label>
+       <input type="number" placeholder="mobile no." id="word" required>
+       <br><br>
+
+       <label for="mail" id="one">Email :</label>
+       <input type="email" placeholder="someone@gmail.com" id="word" required>
+        <br><br>
+         
+       <label for="Gender" >Gender :</label>
+       <label for="female">Female</label>
+       <input type="checkbox" id="check">
+       <label for="male">Male</label>
+       <input type="checkbox" >
+        <br><br>
+       <label for="course" id="one">Course:</label>
+       <select id="word">
+        <option value="course" align="center">Select course</option>
+        <option value="Btech">Bachelor of technology</option>
+        <option value="Bcom">Bachelor of commerce</option>
+        <option value="Bed">Bachelor of education</option>
+        <option value="BBa">Bachelor of Bussiness Administration</option>
+        </select>
+        <br><br>
+        <label for="photo" id="one">Student Photo: </label>
+        <input type="file" id="photo" name="photo" required>
+        <br><br>
+        <label for="address" id="one">Address :</label>
+        <input type="address" placeholder="address" id="virtual" required>
+        <br><br>
+        <button onclick="alert('Record saved successfully')" class="submit">Submit</button>
+
+        </form>
+</body>
+</html>

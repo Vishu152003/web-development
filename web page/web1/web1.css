@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 54px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.445); 
+
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+}
+.container .menu i{
+    color:white;
+    padding-top: 23px;
+    display: none;
+    
+}
+h1{
+    color:white;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 35px;
+    padding-top:12px;
+    
+}
+span{
+    color:yellow;
+     font-weight: 800;
+     letter-spacing: 1px;
+     font-size: 35px;
+    
+}
+.navlinks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:35px;
+    color: white;
+    font-size: 20px;
+    padding-top:18px;
+}
+.navlinks p:hover{
+    color: #1b1b1b;
+    background:#fff;
+    padding: 4px;
+    border-radius: 4px;
+}
+.highlight{
+    color: yellow;
+}
+.first{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+    width: 100%;
+
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start ;
+    color:white;
+    flex-direction: column;
+    gap:25px;
+    }
+
+h4{  
+    color:yellow;
+}
+
+.span{
+    color:yellow;
+}
+.icon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:yellow;
+    gap:15px;
+    height: 30px;
+    }
+.one{
+    border: 1px solid yellow;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 50px;
+}    
+
+.two{
+    border: 1px solid yellow;
+    padding-right: 14px;
+    padding-left: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 50px;
+}    
+.three{
+    border: 1px solid yellow;
+    padding-right: 14px;
+    padding-left: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 50px;
+}    
+.four{
+    border: 1px solid yellow;
+    padding-right: 14px;
+    padding-left: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 50px;
+}    
+.five{
+    border: 1px solid yellow;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 50px;
+    
+}   
+img{
+    border: none;
+    border-radius: 50%;
+
+    
+} 
+img:hover{
+    border: 5px solid;
+    color:blue;
+}
+
+@media(max-width:700px){
+    .navlinks {
+        position: fixed;
+        top:80px;
+        left:0%;
+        background: #111;
+        height: 100vh;
+        width: 100%;
+        display: block;
+        text-align: center;
+    }   
+    .navlinks p{
+        margin: 40px 0;
+
+    }
+    .navlinks p:hover{
+        color:cyan;
+        background: none;
+    }
+    .container .menu i{
+    display: block;
+    }
+    
+}
+

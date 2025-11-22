@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:40px;
+   width:100%;
+   background-color: black;
+  color: white;
+}
+i{
+    padding-right: 10px;
+}
+
+.image{
+    height: 540px;
+    width: 100%;
+    background-image: url(dance.avif);  
+    
+    }
+.header{
+    color: black;
+    padding-top: 120px;
+    font-size:35px;
+}
+.section1{
+    height:200px;
+    width: 100%;
+    background-color: rgb(128, 128, 128);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:25px;
+    padding-bottom: 40px;
+    }
+.heading{
+text-align: center;
+font-size: 35px;
+font-family: cursive;
+background-color: grey;
+padding-top: 20px;
+}
+.container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:12px;
+}
+.one{
+    font-size: 30px;
+}
+
+.class2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:30px;
+} 
+.var i,
+.var img{
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.class1{
+    height: 700px;
+    width: 100%;
+    background-color: #d1e7c8;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+}
+.heading2{
+    font-size: 35px;
+    font-family: cursive;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.street{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap:30px; 
+    width: 80%;
+
+}
+h3{
+    font-family: cursive;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+p{  
+    font-weight: 100;
+    
+}
+.paragraph{
+        max-width: 270px;
+}
+
+
+

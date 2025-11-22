@@ -1,0 +1,60 @@
+*{
+    background-color:wheat;
+    
+}
+#verbal{
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:xx-large;
+    font-weight: bolder;
+    font-display:swap;
+    justify-content: center;
+
+
+}
+.btn{
+    color: black;
+    background-color: bisque;
+    border: tomato;
+    border-radius: 50px;
+}
+#box{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+background-color:blue;
+}
+p{
+    text-align: start;
+    font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+}
+h2{
+    text-align: center;
+    text-decoration:blueviolet;
+
+}
+h5{
+    font-display:swap;
+}
+
+#one{
+    text-align: center;
+    line-height: 40px;
+}
+#two{
+    font-size: 10px;
+}
+
+h1{
+ text-align: center;
+ text-transform: capitalize;
+ text-decoration: teal wavy underline;   
+}
+
+#outer{
+    font-size:25px;
+}
+#inner{
+    font-size: 10px;
+}
+
